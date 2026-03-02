@@ -1,0 +1,1 @@
+"""TrainIQ shared package bootstrap."""

@@ -1,0 +1,1 @@
+"""TrainIQ analytics package bootstrap."""
